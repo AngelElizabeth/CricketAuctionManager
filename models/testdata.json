@@ -1,0 +1,85 @@
+{
+  "teams": [
+    {
+      "id": 1,
+      "teamName": "CSK"
+    },
+    {
+      "id": 2,
+      "teamName": "RCB"
+    }
+  ],
+
+  "players": [
+    {
+      "id": 1,
+      "name": "Virat",
+      "age": 35,
+      "role": "Batsman",
+      "basePrice": 200
+    },
+    {
+      "id": 2,
+      "name": "Rohit",
+      "age": 36,
+      "role": "Batsman",
+      "basePrice": 180
+    },
+    {
+      "id": 3,
+      "name": "Dhoni",
+      "age": 42,
+      "role": "Batsman",
+      "basePrice": 150
+    },
+    {
+      "id": 4,
+      "name": "Siraj",
+      "age": 30,
+      "role": "Bowler",
+      "basePrice": 120
+    },
+    {
+      "id": 5,
+      "name": "Bumrah",
+      "age": 30,
+      "role": "Bowler",
+      "basePrice": 220
+    },
+    {
+      "id": 6,
+      "name": "Shami",
+      "age": 34,
+      "role": "Bowler",
+      "basePrice": 160
+    },
+    {
+      "id": 7,
+      "name": "Hardik",
+      "age": 31,
+      "role": "AllRounder",
+      "basePrice": 250
+    },
+    {
+      "id": 8,
+      "name": "Jadeja",
+      "age": 35,
+      "role": "AllRounder",
+      "basePrice": 240
+    },
+    {
+      "id": 9,
+      "name": "Maxwell",
+      "age": 34,
+      "role": "AllRounder",
+      "basePrice": 210
+    },
+    {
+      "id": 10,
+      "name": "Rahul",
+      "age": 32,
+      "role": "Batsman",
+      "basePrice": 170
+    }
+  ]
+}
