@@ -1,0 +1,38 @@
+name: Cricket Auction Manager CI
+
+on:
+  push:
+    branches:
+      - main
+      - master
+
+  pull_request:
+    branches:
+      - main
+      - master
+
+jobs:
+  build:
+    name: Run Cricket Auction Manager
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Display Node Version
+        run: node --version
+
+      - name: Install Dependencies
+        run: npm install
+
+      - name: Run Cricket Auction Manager
+        run: node app.js
+
+      - name: Workflow Completed
+        run: echo "Cricket Auction Manager executed successfully!"
